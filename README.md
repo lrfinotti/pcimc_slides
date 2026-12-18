@@ -1,6 +1,6 @@
 # Slides for *A Practical and Computational Introduction to Mathematical Cryptography*
 
-These are slides for teaching from *A Practical and Computational Introduction to Mathematical Cryptography* by Luís Finotti, the textbook for CYBR 201 ([book source](https://github.com/lrfinotti/pcimc2)). There is one Jupyter notebook for each of chapters 1–17. Each one follows its chapter in a shorter, presentation style. All theorems, definitions, propositions, algorithms and longer code blocks are kept, numbered as in the book.
+These are slides for teaching from [*A Practical and Computational Introduction to Mathematical Cryptography*](https://luisfinotti.org/pcimc/) by Luís Finotti, the textbook for CYBR 201 ([book source](https://github.com/lrfinotti/pcimc2)). There is one Jupyter notebook for each of chapters 1–17. Each one follows its chapter in a shorter, presentation style. All theorems, definitions, propositions, algorithms and longer code blocks are kept, numbered as in the book.
 
 ## Contents
 
